@@ -7,6 +7,7 @@
   <meta name="description" content="Informativa sulla privacy dell'app Prandify.">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="titolare.js"></script>
 </head>
 <body>
   <header class="top">
@@ -19,30 +20,31 @@
     </nav>
   </header>
 
-  <!-- TODO prima della pubblicazione sugli store: aggiungere nome (o ragione sociale)
-       e indirizzo del titolare del trattamento nella sezione "Titolare". -->
+  <!-- TODO prima della pubblicazione sugli store: scrivere nome (o ragione sociale)
+       e recapito del titolare in titolare.js. -->
   <main class="doc">
     <article lang="it" data-doc="it">
       <h1>Informativa sulla privacy</h1>
-      <p class="meta">Ultimo aggiornamento: 15 ottobre 2026</p>
+      <p class="meta">Ultimo aggiornamento: 28 dicembre 2026</p>
       <p>Prandify è un'app per gestire dispensa, lista della spesa, ricette e piano dei pasti. È pensata per funzionare sul tuo telefono: la maggior parte dei dati non lascia mai il dispositivo. Non mostriamo pubblicità e non vendiamo dati.</p>
 
       <h2>Titolare e contatti</h2>
-      <p>Titolare del trattamento: lo sviluppatore di Prandify. Per qualsiasi richiesta sulla privacy scrivi a <a href="mailto:hello@prandify.com">hello@prandify.com</a>.</p>
+      <p>Titolare del trattamento: <span data-titolare>lo sviluppatore di Prandify</span>. Per qualsiasi richiesta sulla privacy scrivi a <a href="mailto:hello@prandify.com">hello@prandify.com</a>.</p>
 
       <h2>Dati che restano sul telefono</h2>
-      <p>Dispensa, lista della spesa, ricette salvate, piano dei pasti, spese lette dagli scontrini, allergie, obiettivo di calorie e preferenze sono salvati solo sul tuo dispositivo. Non abbiamo server che li ricevono. Puoi esportarli con il backup e cancellarli disinstallando l'app.</p>
+      <p>Dispensa, lista della spesa, ricette salvate, piano dei pasti, spese lette dagli scontrini, allergie, obiettivo di calorie e preferenze sono salvati sul tuo dispositivo (e nel backup dell'iPhone, se è attivo). Non abbiamo server che li ricevono; fanno eccezione dispensa e lista della spesa, solo se attivi la dispensa condivisa descritta sotto. Puoi esportarli con il backup e cancellare quelli sul telefono disinstallando l'app. Se usi la dispensa condivisa, esci prima dalla casa.</p>
 
       <h2>Fotocamera, microfono e foto</h2>
       <p>Sono usati solo quando li attivi tu: per leggere codici a barre, fotografare prodotti, leggere scontrini o dettare. Le immagini vengono elaborate sul telefono e non vengono inviate a noi. La dettatura usa il riconoscimento vocale del telefono (Google su Android, Apple su iPhone), che può elaborare la voce sui propri server secondo le loro informative: all'app arriva solo il testo.</p>
 
       <h2>Intelligenza artificiale e traduzioni</h2>
-      <p>Le funzioni di intelligenza artificiale e traduzione funzionano sul telefono (Gemini Nano di Google, Apple Intelligence, Gemma, Google ML Kit). Alcuni modelli vengono scaricati una volta da Google o Apple; i tuoi testi non vengono inviati a server per essere elaborati.</p>
+      <p>Le funzioni di intelligenza artificiale e traduzione funzionano sul telefono (Gemini Nano di Google, Apple Intelligence, Gemma, Google ML Kit). Alcuni modelli vengono scaricati una volta da Google o Apple; Gemma, facoltativa, da Hugging Face (huggingface.co), che vede l'indirizzo IP come per ogni download. Le traduzioni automatiche restano sul telefono. Solo se tocchi il pulsante di Google Traduttore in una ricetta, il suo testo viene passato a Google Traduttore.</p>
 
       <h2>Servizi di terze parti</h2>
       <ul>
         <li><strong>Dispensa condivisa (facoltativa)</strong> — se la attivi, i prodotti e la lista della spesa della casa vengono sincronizzati tramite Google Firebase (Firestore), con un identificativo anonimo. Puoi uscire dalla casa condivisa in qualsiasi momento.</li>
-        <li><strong>Rapporti sui crash</strong> — se l'app si blocca, un rapporto tecnico (tipo di errore, modello del telefono, versione dell'app) viene inviato a Google Firebase Crashlytics, senza dati personali né contenuti della dispensa, per permetterci di correggere il problema.</li>
+        <li><strong>Rapporti sui crash</strong> — se l'app si blocca, un rapporto tecnico (tipo di errore, modello del telefono, versione dell'app, identificativo di installazione) viene inviato a Google Firebase Crashlytics, senza il tuo nome né i contenuti della dispensa, per permetterci di correggere il problema.</li>
+        <li><strong>Controllo della connessione</strong> — mentre usi l'app, il telefono invia richieste vuote a un indirizzo di Google (connectivitycheck.gstatic.com) per sapere se c'è internet. Non contengono dati dell'app; Google vede l'indirizzo IP.</li>
         <li><strong>Abbonamento</strong> — gli acquisti avvengono tramite Google Play o App Store e sono gestiti con RevenueCat, che riceve un identificativo anonimo e lo stato dell'abbonamento. I dati di pagamento sono trattati solo da Google o Apple e non arrivano mai all'app.</li>
         <li><strong>Siti esterni</strong> — quando cerchi o importi ricette, cerchi un codice a barre su Open Food Facts o apri le offerte dei supermercati, il telefono si collega direttamente a quei siti, che possono registrare la visita secondo le proprie informative.</li>
       </ul>
@@ -68,25 +70,26 @@
 
     <article lang="en" data-doc="en">
       <h1>Privacy policy</h1>
-      <p class="meta">Last updated: 15 October 2026</p>
+      <p class="meta">Last updated: 28 December 2026</p>
       <p>Prandify is an app for managing your pantry, shopping list, recipes and meal plan. It is designed to work on your phone: most data never leaves your device. We show no ads and we don't sell data.</p>
 
       <h2>Controller and contact</h2>
-      <p>Data controller: the developer of Prandify. For any privacy request, write to <a href="mailto:hello@prandify.com">hello@prandify.com</a>.</p>
+      <p>Data controller: <span data-titolare>the developer of Prandify</span>. For any privacy request, write to <a href="mailto:hello@prandify.com">hello@prandify.com</a>.</p>
 
       <h2>Data that stays on your phone</h2>
-      <p>Pantry, shopping list, saved recipes, meal plan, expenses read from receipts, allergies, calorie goal and preferences are stored only on your device. We have no servers that receive them. You can export them with the backup and delete them by uninstalling the app.</p>
+      <p>Pantry, shopping list, saved recipes, meal plan, expenses read from receipts, allergies, calorie goal and preferences are stored on your device (and in your iPhone backup, if it is on). We have no servers that receive them, except for the pantry and shopping list, only if you turn on the shared pantry described below. You can export them with the backup and delete those on your phone by uninstalling the app. If you use the shared pantry, leave the household first.</p>
 
       <h2>Camera, microphone and photos</h2>
       <p>They are used only when you turn them on: to read barcodes, photograph products, read receipts or dictate. Images are processed on the phone and are not sent to us. Dictation uses the phone's speech recognition (Google on Android, Apple on iPhone), which may process your voice on its own servers under their policies: the app only receives the text.</p>
 
       <h2>Artificial intelligence and translation</h2>
-      <p>AI and translation features run on the phone (Google's Gemini Nano, Apple Intelligence, Gemma, Google ML Kit). Some models are downloaded once from Google or Apple; your texts are not sent to servers for processing.</p>
+      <p>AI and translation features run on the phone (Google's Gemini Nano, Apple Intelligence, Gemma, Google ML Kit). Some models are downloaded once from Google or Apple; Gemma, which is optional, comes from Hugging Face (huggingface.co), which sees your IP address as with any download. Automatic translations stay on the phone. Only if you tap the Google Translate button in a recipe is its text passed to Google Translate.</p>
 
       <h2>Third-party services</h2>
       <ul>
         <li><strong>Shared pantry (optional)</strong> — if you turn it on, the household's products and shopping list are synced through Google Firebase (Firestore) using an anonymous identifier. You can leave the shared household at any time.</li>
-        <li><strong>Crash reports</strong> — if the app crashes, a technical report (error type, phone model, app version) is sent to Google Firebase Crashlytics, with no personal data or pantry contents, so we can fix the problem.</li>
+        <li><strong>Crash reports</strong> — if the app crashes, a technical report (error type, phone model, app version, installation identifier) is sent to Google Firebase Crashlytics, without your name or pantry contents, so we can fix the problem.</li>
+        <li><strong>Connection check</strong> — while you use the app, your phone sends empty requests to a Google address (connectivitycheck.gstatic.com) to see whether it is online. They contain no app data; Google sees your IP address.</li>
         <li><strong>Subscription</strong> — purchases go through Google Play or the App Store and are managed with RevenueCat, which receives an anonymous identifier and the subscription status. Payment details are handled only by Google or Apple and never reach the app.</li>
         <li><strong>External sites</strong> — when you search or import recipes, look up a barcode on Open Food Facts or open supermarket offers, your phone connects directly to those sites, which may record the visit under their own policies.</li>
       </ul>
@@ -112,25 +115,26 @@
 
     <article lang="tr" data-doc="tr">
       <h1>Gizlilik politikası</h1>
-      <p class="meta">Son güncelleme: 15 Ekim 2026</p>
+      <p class="meta">Son güncelleme: 28 Aralık 2026</p>
       <p>Prandify; kilerini, alışveriş listeni, tariflerini ve yemek planını yönetmen için bir uygulamadır. Telefonunda çalışacak şekilde tasarlandı: verilerin çoğu cihazından hiç çıkmaz. Reklam göstermiyoruz ve veri satmıyoruz.</p>
 
       <h2>Veri sorumlusu ve iletişim</h2>
-      <p>Veri sorumlusu: Prandify geliştiricisi. Gizlilikle ilgili her talep için <a href="mailto:hello@prandify.com">hello@prandify.com</a> adresine yaz.</p>
+      <p>Veri sorumlusu: <span data-titolare>Prandify geliştiricisi</span>. Gizlilikle ilgili her talep için <a href="mailto:hello@prandify.com">hello@prandify.com</a> adresine yaz.</p>
 
       <h2>Telefonda kalan veriler</h2>
-      <p>Kiler, alışveriş listesi, kaydedilen tarifler, yemek planı, fişlerden okunan harcamalar, alerjiler, kalori hedefi ve tercihler yalnızca cihazında saklanır. Bunları alan bir sunucumuz yok. Yedekle dışa aktarabilir, uygulamayı kaldırarak silebilirsin.</p>
+      <p>Kiler, alışveriş listesi, kaydedilen tarifler, yemek planı, fişlerden okunan harcamalar, alerjiler, kalori hedefi ve tercihler cihazında (ve açıksa iPhone yedeğinde) saklanır. Bunları alan bir sunucumuz yok; yalnızca aşağıda anlatılan ortak kileri açarsan kiler ve alışveriş listesi bunun dışındadır. Yedekle dışa aktarabilir, uygulamayı kaldırarak telefondakileri silebilirsin. Ortak kileri kullanıyorsan önce ortak evden ayrıl.</p>
 
       <h2>Kamera, mikrofon ve fotoğraflar</h2>
       <p>Yalnızca sen açtığında kullanılır: barkod okumak, ürün fotoğrafı çekmek, fiş okumak veya sesle yazmak için. Görüntüler telefonda işlenir, bize gönderilmez. Sesle yazma, telefonun ses tanıma hizmetini (Android'de Google, iPhone'da Apple) kullanır; bu hizmet sesi kendi politikalarına göre kendi sunucularında işleyebilir, uygulamaya yalnızca metin gelir.</p>
 
       <h2>Yapay zekâ ve çeviri</h2>
-      <p>Yapay zekâ ve çeviri özellikleri telefonda çalışır (Google Gemini Nano, Apple Intelligence, Gemma, Google ML Kit). Bazı modeller Google veya Apple'dan bir kez indirilir; metinlerin işlenmek üzere sunuculara gönderilmez.</p>
+      <p>Yapay zekâ ve çeviri özellikleri telefonda çalışır (Google Gemini Nano, Apple Intelligence, Gemma, Google ML Kit). Bazı modeller Google veya Apple'dan bir kez indirilir; isteğe bağlı olan Gemma ise Hugging Face'ten (huggingface.co) indirilir ve her indirmede olduğu gibi IP adresini görür. Otomatik çeviriler telefonda kalır. Yalnızca bir tarifte Google Çeviri düğmesine dokunursan metni Google Çeviri'ye gönderilir.</p>
 
       <h2>Üçüncü taraf hizmetler</h2>
       <ul>
         <li><strong>Ortak kiler (isteğe bağlı)</strong> — açarsan evin ürünleri ve alışveriş listesi anonim bir kimlikle Google Firebase (Firestore) üzerinden eşitlenir. Ortak evden istediğin zaman ayrılabilirsin.</li>
-        <li><strong>Çökme raporları</strong> — uygulama çökerse, sorunu düzeltebilmemiz için teknik bir rapor (hata türü, telefon modeli, uygulama sürümü) kişisel veri ya da kiler içeriği olmadan Google Firebase Crashlytics'e gönderilir.</li>
+        <li><strong>Çökme raporları</strong> — uygulama çökerse, sorunu düzeltebilmemiz için teknik bir rapor (hata türü, telefon modeli, uygulama sürümü, kurulum kimliği) adın ya da kiler içeriğin olmadan Google Firebase Crashlytics'e gönderilir.</li>
+        <li><strong>Bağlantı kontrolü</strong> — uygulamayı kullanırken telefon, internet olup olmadığını anlamak için bir Google adresine (connectivitycheck.gstatic.com) boş istekler gönderir. Uygulama verisi içermezler; Google IP adresini görür.</li>
         <li><strong>Abonelik</strong> — satın alımlar Google Play veya App Store üzerinden yapılır ve RevenueCat ile yönetilir; RevenueCat anonim bir kimlik ve abonelik durumunu alır. Ödeme bilgileri yalnızca Google veya Apple tarafından işlenir, uygulamaya asla ulaşmaz.</li>
         <li><strong>Harici siteler</strong> — tarif arayıp içe aktardığında, Open Food Facts'te barkod sorguladığında ya da market indirimlerini açtığında telefon doğrudan bu sitelere bağlanır; bu siteler ziyareti kendi politikalarına göre kaydedebilir.</li>
       </ul>
