@@ -160,7 +160,7 @@
   </main>
 
   <footer>
-    <p><a href="./">Prandify</a> · <a href="mailto:hello@prandify.com">hello@prandify.com</a></p>
+    <p><a href="./">Prandify</a> · <a href="condizioni.html" data-terms>Condizioni d'uso</a> · <a href="mailto:hello@prandify.com">hello@prandify.com</a></p>
   </footer>
 
   <script>
@@ -189,6 +189,7 @@
       document.querySelectorAll('.brand-logo').forEach(i => { i.src = sticks ? 'img/logo-sticks.svg' : 'img/logo.svg'; });
       document.querySelectorAll('.lang-menu button').forEach(b => b.classList.toggle('on', b.dataset.lang === l));
       showCurrent(l);
+      document.querySelector('[data-terms]').textContent = { it: "Condizioni d'uso", tr: 'Kullanım koşulları' }[doc] || 'Terms of use';
       try { localStorage.setItem('lang', l); } catch (_) {}
     }
     document.querySelectorAll('.lang-menu button').forEach(b => b.onclick = () => setLang(b.dataset.lang));
